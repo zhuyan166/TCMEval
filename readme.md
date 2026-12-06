@@ -34,7 +34,7 @@ TCM-Eval: A Comprehensive and Professional Benchmark System for Traditional Chin
 
 ### Introduction
 
-The Traditional Chinese Medicine Evaluation System (TCM-Eval) is a comprehensive benchmark system developed by the Xingxi Shuxia Team, whose members have expertise in traditional Chinese medicine (TCM) theory and medical informatics.
+The Traditional Chinese Medicine Evaluation System (TCMEval) is a comprehensive benchmark system developed by the Xingxi Shuxia Team, whose members have expertise in traditional Chinese medicine (TCM) theory and medical informatics.
 
 TCM-Eval provides a collection of basic and advanced benchmark datasets covering various areas of traditional Chinese medicine, including basic research, clinical research, medical informatics, and policy and management. It is designed to comprehensively assess research outcomes, technological capabilities, and related performance in the TCM field. It can also serve as an assessment resource for TCM education, supporting the evaluation of knowledge and competencies and contributing to the development of the TCM field.
 
@@ -130,17 +130,12 @@ If you find our work useful for your research, please consider citing the follow
 
 **TCMEval-SDT**
 
-```bibtex
-@article{wang2025scidata,
-  title={TCMEval-SDT: a benchmark dataset for syndrome differentiation thought of traditional Chinese medicine},
-  author={Zhe Wang, Meng Hao, Suyuan Peng, et al.},
-  journal={Scientific Data},
-  year={2025}
-}
-```
+Data DOI:
+Zhu, Yan (2024). TCMEval-SDT. figshare. Dataset. https://doi.org/10.6084/m9.figshare.27184596.v5
 
-Or:
+and
 
+paper:
 Wang, Z., Hao, M., Peng, S. et al. TCMEval-SDT: a benchmark dataset for syndrome differentiation thought of traditional Chinese medicine. *Scientific Data* 12, 437 (2025). https://doi.org/10.1038/s41597-025-04772-9
 
 **TCMEval-PA**
