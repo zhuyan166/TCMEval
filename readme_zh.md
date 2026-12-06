@@ -112,13 +112,8 @@ If you find our work useful for your research, please consider citing it:
 
 **- TCMEval-SDT**
 ```
-@article{wang2025scidata,
-  title={TCMEval-SDT: a benchmark dataset for syndrome differentiation thought of traditional Chinese medicine},
-  author={Zhe Wang, Meng Hao, Suyuan Peng, et al.},
-  journal={Scientific Data},
-  year={2025}
-}
-或者
+https://doi.org/10.6084/m9.figshare.27184596
+和
 Wang, Z., Hao, M., Peng, S. et al. TCMEval-SDT: a benchmark dataset for syndrome differentiation thought of traditional Chinese medicine. Sci Data 12, 437 (2025). https://doi.org/10.1038/s41597-025-04772-9     
 ```
 
