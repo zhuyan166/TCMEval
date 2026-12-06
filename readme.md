@@ -129,15 +129,17 @@ If you find our work useful for your research, please consider citing the follow
 ```
 
 **TCMEval-SDT**
-
+```
 Data DOI:
+
 Zhu, Yan (2024). TCMEval-SDT. figshare. Dataset. https://doi.org/10.6084/m9.figshare.27184596.v5
-
+```
 and
+```
+Paper:
 
-paper:
 Wang, Z., Hao, M., Peng, S. et al. TCMEval-SDT: a benchmark dataset for syndrome differentiation thought of traditional Chinese medicine. *Scientific Data* 12, 437 (2025). https://doi.org/10.1038/s41597-025-04772-9
-
+```
 **TCMEval-PA**
 
 ```bibtex
